@@ -39,7 +39,7 @@ export default function Customers() {
     <div className="flex flex-col gap-6">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-heading font-bold text-foreground">Customers</h1>
+          <h1 className="text-3xl font-bold text-foreground" style={{ fontFamily: 'var(--font-heading)' }}>Customers</h1>
           <p className="text-muted-foreground mt-1">View and manage your active customer accounts.</p>
         </div>
         <Button className="font-semibold shadow-md">

@@ -34,7 +34,7 @@ export default function Opportunities() {
     <div className="flex flex-col gap-6 h-[calc(100vh-8rem)]">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 shrink-0">
         <div>
-          <h1 className="text-3xl font-heading font-bold text-foreground">Pipeline</h1>
+          <h1 className="text-3xl font-bold text-foreground" style={{ fontFamily: 'var(--font-heading)' }}>Pipeline</h1>
           <p className="text-muted-foreground mt-1">Manage deals across different stages of your sales cycle.</p>
         </div>
         <Button className="font-semibold shadow-md">
